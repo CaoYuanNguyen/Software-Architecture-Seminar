@@ -1,0 +1,68 @@
+D:\abccc\CachingAPII\bin\Debug\net9.0\appsettings.Development.json
+D:\abccc\CachingAPII\bin\Debug\net9.0\appsettings.json
+D:\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.staticwebassets.endpoints.json
+D:\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.exe
+D:\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.deps.json
+D:\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.runtimeconfig.json
+D:\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.dll
+D:\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.pdb
+D:\abccc\CachingAPII\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\abccc\CachingAPII\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.csproj.AssemblyReference.cache
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.GeneratedMSBuildEditorConfig.editorconfig
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.AssemblyInfoInputs.cache
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.AssemblyInfo.cs
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.csproj.CoreCompileInputs.cache
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.MvcApplicationPartsAssemblyInfo.cs
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.MvcApplicationPartsAssemblyInfo.cache
+D:\abccc\CachingAPII\obj\Debug\net9.0\scopedcss\bundle\CachingAPII.styles.css
+D:\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets.build.json
+D:\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets.development.json
+D:\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets\msbuild.CachingAPII.Microsoft.AspNetCore.StaticWebAssets.props
+D:\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets\msbuild.CachingAPII.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets\msbuild.build.CachingAPII.props
+D:\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.CachingAPII.props
+D:\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.CachingAPII.props
+D:\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets.pack.json
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingA.8EE860B2.Up2Date
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.dll
+D:\abccc\CachingAPII\obj\Debug\net9.0\refint\CachingAPII.dll
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.pdb
+D:\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.genruntimeconfig.cache
+D:\abccc\CachingAPII\obj\Debug\net9.0\ref\CachingAPII.dll
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\appsettings.Development.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.staticwebassets.endpoints.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\appsettings.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.exe
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.deps.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.runtimeconfig.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.dll
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\CachingAPII.pdb
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\Pipelines.Sockets.Unofficial.dll
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\StackExchange.Redis.dll
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\bin\Debug\net9.0\System.IO.Hashing.dll
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.csproj.AssemblyReference.cache
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.GeneratedMSBuildEditorConfig.editorconfig
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.AssemblyInfoInputs.cache
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.AssemblyInfo.cs
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.csproj.CoreCompileInputs.cache
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.MvcApplicationPartsAssemblyInfo.cs
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.MvcApplicationPartsAssemblyInfo.cache
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\scopedcss\bundle\CachingAPII.styles.css
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets.build.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets.development.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingA.8EE860B2.Up2Date
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.dll
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\refint\CachingAPII.dll
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.pdb
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\CachingAPII.genruntimeconfig.cache
+C:\KIẾN TRÚC PHẦN MỀM\SEMINAR\abccc\abccc\CachingAPII\obj\Debug\net9.0\ref\CachingAPII.dll

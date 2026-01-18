@@ -1,0 +1,6 @@
+@CachingAPII_HostAddress = http://localhost:5155
+
+GET {{CachingAPII_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

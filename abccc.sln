@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CachingAPII", "CachingAPII\CachingAPII.csproj", "{06E57B8A-9CD9-F24C-B364-9801FFFFD929}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{06E57B8A-9CD9-F24C-B364-9801FFFFD929}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06E57B8A-9CD9-F24C-B364-9801FFFFD929}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06E57B8A-9CD9-F24C-B364-9801FFFFD929}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06E57B8A-9CD9-F24C-B364-9801FFFFD929}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B7272F0A-76D7-4E14-9ECC-989E1B5DF722}
+	EndGlobalSection
+EndGlobal
